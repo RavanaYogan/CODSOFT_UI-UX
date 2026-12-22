@@ -36,6 +36,10 @@ A black and gold desktop storefront: home page with flash sales, categories, bes
 
 Built by [Malan Amirtha Yogan](https://ravanayogan.github.io/)
 
+## No scraping or AI training
+
+Please don't scrape this repository, mirror it onto directory or aggregator sites, or use its code, text or images to train AI models.
+
 ## More from Ravana Yogan
 
 - [Notch Island for Linux](https://github.com/RavanaYogan/notch-island)
